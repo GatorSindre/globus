@@ -71,9 +71,11 @@ class GamePage extends StatelessWidget {
           for (final guess in _game.guesses)
             Row(
               spacing: 5.0,
+              mainAxisAlignment: .start,
+              crossAxisAlignment: .center,
               children: [
-                for (int i = 0; i < 5; i++)
-                  Tile(guess[i].char, guess[i].type)
+                for (final letter in guess)
+                  Tile(letter.char, letter.type)
               ],
             )
         ],
